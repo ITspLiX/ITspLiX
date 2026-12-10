@@ -6,6 +6,14 @@ I build and run practical tools that connect my interests in IT infrastructure, 
 
 I care about useful features, clear interfaces and setups that other people can understand and maintain.
 
+## Project overview
+
+![Christian · spLiX – Project overview](docs/diagrams/programmablaufplan.svg)
+
+[SVG öffnen](docs/diagrams/programmablaufplan.svg) · [Mermaid-Quelldatei](docs/diagrams/programmablaufplan.mmd)
+
+Overview of the public projects featured on this profile. This is a portfolio map, not an application control-flow diagram.
+
 ## What I work on
 
 - **Self-hosted applications** — tools that people can run on their own infrastructure.
