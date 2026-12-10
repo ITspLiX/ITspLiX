@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="840" viewBox="0 0 1200 840" role="img" aria-labelledby="title desc"><title id="title">Christian · spLiX</title><desc id="desc">Overview of the public projects featured on this profile. This is a portfolio map, not an application control-flow diagram.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#617780"/></marker></defs>
+<style>text{font-family:Segoe UI,Arial,sans-serif;fill:#17343e}.edge{fill:none;stroke:#617780;stroke-width:1.6;marker-end:url(#arrow)}.label{font-size:13px;paint-order:stroke;stroke:#f3f6f7;stroke-width:5px;stroke-linejoin:round}</style>
+<rect width="1200" height="840" fill="#f3f6f7"/><text x="60" y="55" font-size="14" letter-spacing="3">ITspLiX · PROJECT OVERVIEW</text><text x="60" y="106" font-size="32" font-weight="700">Christian · spLiX</text>
+<rect x="440.0" y="167.0" width="320" height="86" rx="43.0" fill="#dcecef" stroke="#9bb1b9"/>
+<path class="edge" d="M600 253.0V282.5H600V312.0"/>
+<path class="edge" d="M600 398.0V427.5H230V457.0"/>
+<path class="edge" d="M600 398.0V427.5H970V457.0"/>
+<path class="edge" d="M230 543.0V572.5H600V602.0"/>
+<path class="edge" d="M970 543.0V572.5H600V602.0"/>
+<text text-anchor="middle" font-size="16"><tspan x="600" y="215">Christian · spLiX</tspan></text>
+<rect x="440.0" y="312.0" width="320" height="86" rx="12" fill="white" stroke="#9bb1b9"/>
+<text text-anchor="middle" font-size="16"><tspan x="600" y="349">Self-hosting · Automation · Gaming</tspan><tspan x="600" y="371">tools</tspan></text>
+<rect x="70.0" y="457.0" width="320" height="86" rx="12" fill="white" stroke="#9bb1b9"/>
+<text text-anchor="middle" font-size="16"><tspan x="230" y="494">OpenRustPlus: Rust companion</tspan><tspan x="230" y="516">application</tspan></text>
+<rect x="810.0" y="457.0" width="320" height="86" rx="12" fill="white" stroke="#9bb1b9"/>
+<text text-anchor="middle" font-size="16"><tspan x="970" y="494">Kontor ERP: local IT-service</tspan><tspan x="970" y="516">portfolio demo</tspan></text>
+<rect x="440.0" y="602.0" width="320" height="86" rx="12" fill="white" stroke="#9bb1b9"/>
+<text text-anchor="middle" font-size="16"><tspan x="600" y="639">Node.js · JavaScript · Python ·</tspan><tspan x="600" y="661">Docker</tspan></text>
+<text x="60" y="775" font-size="14">Vereinfachte Darstellung · Details und Grenzen in der README · Stand: 10.12.2026</text><text x="60" y="805" font-size="13">Abgerundet = Start / Status · Rechteck = Verarbeitung · Raute = Entscheidung</text></svg>
