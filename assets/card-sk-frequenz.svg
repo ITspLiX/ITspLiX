@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="200" viewBox="0 0 500 200" role="img" aria-label="SK Frequenz: Self-hosted music dashboard and Discord bot with GitHub/Google login, discovery, private playlists and a TeamSpeak bridge.">
+<style>text{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif}</style>
+<rect x=".5" y=".5" width="499" height="199" rx="16" fill="#0f1723" stroke="#28313e"/>
+<text x="24" y="46" fill="#f2f5f7" font-size="22" font-weight="700">SK Frequenz</text>
+<text x="24" y="84" fill="#a1adbb" font-size="14">Self-hosted music dashboard and Discord bot with</text><text x="24" y="105" fill="#a1adbb" font-size="14">GitHub/Google login, discovery, private playlists and a</text><text x="24" y="126" fill="#a1adbb" font-size="14">TeamSpeak bridge.</text><rect x="24" y="156" width="72" height="24" rx="12" fill="#c0f56c" fill-opacity=".1" stroke="#c0f56c" stroke-opacity=".25"/><text x="34" y="172" fill="#c0f56c" font-size="12">Discord</text><rect x="103.80000000000001" y="156" width="87" height="24" rx="12" fill="#c0f56c" fill-opacity=".1" stroke="#c0f56c" stroke-opacity=".25"/><text x="113.80000000000001" y="172" fill="#c0f56c" font-size="12">TeamSpeak</text><rect x="198.40000000000003" y="156" width="57" height="24" rx="12" fill="#c0f56c" fill-opacity=".1" stroke="#c0f56c" stroke-opacity=".25"/><text x="208.40000000000003" y="172" fill="#c0f56c" font-size="12">OAuth</text>
+<circle cx="277" cy="168" r="6" fill="#f1e05a"/><text x="289" y="172" fill="#7f8c9c" font-size="12">JavaScript</text>
+</svg>
