@@ -1,36 +1,51 @@
-# Christian · spLiX
+<p align="center">
+  <img src="assets/banner.svg" alt="Christian · spLiX — IT systems electronics technician building self-hosted tools, infrastructure and automation" width="100%">
+</p>
 
-**IT systems electronics technician · Self-hosting · Automation**
+I build practical tools around IT infrastructure, software and gaming, and I like owning both halves of a project: **writing the tool and keeping it running**. My background is IT systems electronics, so my projects usually end up on hardware I look after myself.
 
-I build and run practical tools that connect my interests in IT infrastructure, software and gaming. My background is in IT systems electronics, and I enjoy working across both sides of a project: developing the tool and keeping it running.
+What I care about: features people actually use, interfaces that explain themselves, and setups someone else can understand and maintain.
 
-I care about useful features, clear interfaces and setups that other people can understand and maintain.
+## Currently building
 
-## Project overview
+<img src="assets/card-business-portal.svg" alt="Business portal — self-hosted portal for a small IT business: tickets, ERP, mail, time tracking and game server monitoring. PHP 8.3, MariaDB, Docker. Private, in production." width="49%">
 
-![Christian · spLiX – Project overview](docs/diagrams/programmablaufplan.svg)
+A self-hosted business portal that replaces a patchwork of older tools: support tickets with a customer status page, quotes and invoices, mailboxes, time tracking, maintenance plans and game server monitoring with per-server alerts. Tested end to end with Playwright and automated accessibility checks (WCAG 2.1 AA). The code is private; the way I build is not.
 
-[SVG öffnen](docs/diagrams/programmablaufplan.svg) · [Mermaid-Quelldatei](docs/diagrams/programmablaufplan.mmd)
+## Projects
 
-Overview of the public projects featured on this profile. This is a portfolio map, not an application control-flow diagram.
+<p>
+  <a href="https://github.com/ITspLiX/OpenRustPlus"><img src="assets/card-openrustplus.svg" alt="OpenRustPlus — self-hosted Rust+ companion web app" width="49%"></a>
+  <a href="https://github.com/ITspLiX/sk-frequenz"><img src="assets/card-sk-frequenz.svg" alt="SK Frequenz — self-hosted music dashboard and Discord bot" width="49%"></a>
+  <a href="https://github.com/ITspLiX/erp"><img src="assets/card-kontor-erp.svg" alt="Kontor ERP — lean ERP demo running in Docker" width="49%"></a>
+</p>
 
-## What I work on
+**[OpenRustPlus](https://github.com/ITspLiX/OpenRustPlus)** is the one I'm preparing for wider use: installation, documentation, tests and account security come first. MIT-licensed; third-party components and game artwork keep their own licenses.
 
-- **Self-hosted applications** — tools that people can run on their own infrastructure.
-- **Infrastructure and automation** — Linux and Windows systems, Docker, Proxmox and scripts that simplify recurring tasks.
-- **Gaming tools** — companion applications and community integrations, particularly around Rust.
+## How I work
 
-## Featured project
+| | |
+|---|---|
+| **Self-hosted first** | Docker Compose, Proxmox containers, encrypted backups and a rollback path before every deploy. |
+| **Secure by default** | Secrets stay out of repos, logins go through OAuth, outbound requests pass an SSRF guard. |
+| **Tested, not hoped** | Integration tests against throwaway stacks, Playwright end-to-end runs, static analysis in CI. |
+| **Readable** | Small modules, plain language in the UI, docs next to the code. |
 
-### [OpenRustPlus](https://github.com/ITspLiX/OpenRustPlus)
+## Toolbox
 
-A self-hosted Rust+ companion web application that brings live maps, smart-device controls, team information, chat automation and genetics tools into one dashboard.
+`JavaScript / Node.js` `PHP` `Python` `TypeScript` `Java` `PowerShell`
+`Docker` `Proxmox` `Linux` `Windows` `MariaDB` `nginx` `Caddy` `Playwright`
 
-I'm preparing the project for wider use, with a focus on installation, documentation, testing and account security. The OpenRustPlus source code is MIT-licensed; third-party components and game artwork retain their respective licenses and rights.
+## Project map
 
-## Technologies & interests
+<details>
+<summary>How the public projects fit together</summary>
 
-JavaScript / Node.js · Python · Java · Docker · Linux · Windows · Proxmox
+![Project overview](docs/diagrams/programmablaufplan.svg)
+
+[Open the SVG](docs/diagrams/programmablaufplan.svg) · [Mermaid source](docs/diagrams/programmablaufplan.mmd). This is a portfolio map, not an application control flow.
+
+</details>
 
 ## Get in touch
 
